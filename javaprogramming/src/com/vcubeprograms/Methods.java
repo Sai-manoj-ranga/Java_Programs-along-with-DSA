@@ -313,6 +313,20 @@ public class Methods {
 		}
 		return arr;
 	}
+	static int[] selectionSort(int[] arr) {
+		for(int i=0;i<arr.length;i++) {
+			int ind=0;
+			for(int j=i+1;j<arr.length;j++) {
+				if(arr[j]<arr[ind]) {
+					ind=j;
+				}
+			}
+			int temp=arr[i];
+			arr[i]=arr[ind];
+			arr[ind]=temp;
+		}
+		return arr;
+	}
 
 	static void righttriangle(int n) {
 		for (int i = 1; i <= n; i++) {
@@ -534,6 +548,8 @@ public class Methods {
 		char c = 'a';
 		getasciivalue(c);
 		getcharacter(100);
+		int[] solve=selectionSort(arr);
+		System.out.println(Arrays.toString(solve));
 
 	}
 

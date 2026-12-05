@@ -48,7 +48,7 @@ public class EmployeeSalary {
 		System.out.println("Annual Net Salary: "+annualNetSalary);
 		System.out.println("            Thank you!           ");
 	}
-	public static void main(String[] args) {
+    static public void main(String[] args) {
 		// TODO Auto-generated method stub  
 		EmployeeSalary emp=new EmployeeSalary();
 		emp.calculateMonthlyPF();
